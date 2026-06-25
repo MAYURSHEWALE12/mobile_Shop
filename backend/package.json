@@ -1,0 +1,24 @@
+{
+  "name": "mobile-billing-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "mongoose": "^8.8.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "multer": "^1.4.5-lts.2",
+    "qrcode": "^1.5.4",
+    "pdfkit": "^0.15.0",
+    "axios": "^1.7.7",
+    "express-rate-limit": "^7.4.1",
+    "helmet": "^8.0.0",
+    "express-validator": "^7.2.0"
+  }
+}

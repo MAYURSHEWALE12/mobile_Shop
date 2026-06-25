@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --color-brand-bg: #F4F3FF;
+  --color-brand-content: #EEF2FF;
+  --color-brand-card: #FFFFFF;
+  --color-brand-dark: #1E1B4B;
+  --color-brand-muted: #64748B;
+  --color-brand-primary: #4338CA;
+  --color-brand-primary-light: #EEF2FF;
+  --color-brand-success: #10B981;
+  --color-brand-danger: #EF4444;
+  --color-brand-border: #E8E5FF;
+  --color-brand-warning: #F59E0B;
+  --radius-brand: 12px;
+}
+
+@theme {
+  --color-brand-bg: var(--color-brand-bg);
+  --color-brand-content: var(--color-brand-content);
+  --color-brand-card: var(--color-brand-card);
+  --color-brand-dark: var(--color-brand-dark);
+  --color-brand-muted: var(--color-brand-muted);
+  --color-brand-primary: var(--color-brand-primary);
+  --color-brand-primary-light: var(--color-brand-primary-light);
+  --color-brand-success: var(--color-brand-success);
+  --color-brand-danger: var(--color-brand-danger);
+  --color-brand-border: var(--color-brand-border);
+  --color-brand-warning: var(--color-brand-warning);
+  --radius-brand: var(--radius-brand);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-dark);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .brand-card {
+    background: var(--color-brand-card);
+    border-radius: var(--radius-brand);
+    border: 1px solid var(--color-brand-border);
+    box-shadow: 0 1px 4px rgba(67, 56, 202, 0.04);
+  }
+
+  .glass-card {
+    background: var(--color-brand-card);
+    border-radius: var(--radius-brand);
+    border: 1px solid var(--color-brand-border);
+  }
+
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: rgba(67, 56, 202, 0.15); border-radius: 9999px; }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(67, 56, 202, 0.35); }
+  .scrollbar-none::-webkit-scrollbar { display: none !important; }
+  .scrollbar-none { -ms-overflow-style: none !important; scrollbar-width: none !important; }
+}
